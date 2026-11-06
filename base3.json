@@ -15,6 +15,7 @@
 	"repository": "https://github.com/ddbase3/KeyHarborDemo",
 	"dependencies": {
 		"Base3Framework": ">=4.10.0",
-		"CredentialFoundation": ">=4.1.0"
+		"CredentialFoundation": ">=4.1.0",
+		"UiFoundation": ">=4.3.0"
 	}
 }

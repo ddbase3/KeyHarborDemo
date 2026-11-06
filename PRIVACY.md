@@ -240,3 +240,15 @@ If KeyHarborDemo is enabled outside a development environment, verify:
 - query-string logging policy for the echo endpoint
 - active credential implementation and replay behavior
 - whether reference tooling should remain installed after integration testing
+
+## Settings navigation and permission boundary
+
+The new feature-controlled Settings tab uses `IAuthorizationService` to check
+the host's configured developer audience and native administrator status before
+rendering the browser-based test interface. BASE3 feature audience settings are
+stored by the host configuration backend, not by this demo plugin. The JSON
+credential-authentication path retains independent service-grant decisions
+through `ICredentialAccess`, and does not require the administrator tab feature.
+This change does not add storage of bearer tokens, HMAC secrets or request
+content. The existing credential processing and security limitations continue
+to apply.

@@ -40,16 +40,16 @@ CredentialFoundation\Api\ICredentialServiceProvider
 
 ## Administration UI
 
-Base3IliasLab receives a third subtab under `API Keys`:
+`KeyharbordemoSettingsTab` contributes the existing test display beneath the
+shared Credentials settings group. It is also its own discoverable BASE3 feature,
+with `development` as the default audience. The HTML administration interface
+requires both the native `system/admin` authorization and the tab feature
+permission, as determined by `IAuthorizationService`.
 
-```text
-API Keys
-├── My API Keys
-├── Administration
-└── Demo
-```
-
-The HTML test interface requires `system/admin` permission.
+The JSON endpoint deliberately remains governed by `ICredentialAccess` and
+its independently granted credential-service permissions, not by the admin
+navigation permission. Existing bearer/HMAC integrations and service grants
+continue to work without an ILIAS user session.
 
 The JSON endpoint performs credential authentication from real HTTP headers. Host-level routing and session requirements still depend on the active BASE3 host integration.
 

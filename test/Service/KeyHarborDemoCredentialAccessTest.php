@@ -8,7 +8,8 @@ use Base3\Api\IMvcView;
 use Base3\Api\IRequest;
 use Base3\LinkTarget\Api\ILinkTargetService;
 use Base3\Logger\Api\ILogger;
-use Base3\Usermanager\Api\IUsermanager;
+use Base3\Authorization\Api\IAuthorizationService;
+use Base3\Authorization\Dto\AuthorizationDecision;
 use CredentialFoundation\Api\ICredentialAccess;
 use CredentialFoundation\Dto\CredentialAuthenticationResult;
 use KeyHarborDemo\Display\KeyHarborDemoAdminDisplay;
@@ -41,13 +42,17 @@ final class KeyHarborDemoCredentialAccessTest extends TestCase {
 		$accesscontrol = $this->createMock(IAccesscontrol::class);
 		$accesscontrol->method('getUserId')->willReturn(42);
 
+		$authorization = $this->createMock(IAuthorizationService::class);
+		$authorization->method('getDefaultAuthority')->willReturn('ilias');
+		$authorization->method('decide')->willReturn(AuthorizationDecision::deny());
+
 		$display = new KeyHarborDemoAdminDisplay(
 			$request,
 			$this->createStub(IMvcView::class),
 			$this->createStub(IAssetResolver::class),
 			$this->createStub(ILinkTargetService::class),
 			$this->createStub(ILogger::class),
-			$this->createStub(IUsermanager::class),
+			$authorization,
 			$accesscontrol,
 			$credentialAccess
 		);

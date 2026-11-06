@@ -9,8 +9,9 @@ use Base3\Api\IMvcView;
 use Base3\Api\IRequest;
 use Base3\LinkTarget\Api\ILinkTargetService;
 use Base3\Logger\Api\ILogger;
-use Base3\Usermanager\Api\IUsermanager;
-use Base3\Usermanager\Permission;
+use Base3\Authorization\Api\IAuthorizationService;
+use UiFoundation\Settings\SettingsAdministrationAccess;
+use KeyHarborDemo\SettingsTab\KeyharbordemoSettingsTab;
 use CredentialFoundation\Api\ICredentialAccess;
 use CredentialFoundation\Dto\CredentialAuthenticationResult;
 use KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
@@ -27,7 +28,7 @@ final class KeyHarborDemoAdminDisplay implements IDisplay {
 		private readonly IAssetResolver $assetResolver,
 		private readonly ILinkTargetService $linkTargetService,
 		private readonly ILogger $logger,
-		private readonly IUsermanager $usermanager,
+		private readonly IAuthorizationService $authorization,
 		private readonly IAccesscontrol $accesscontrol,
 		private readonly ICredentialAccess $credentialAccess
 	) {}
@@ -66,10 +67,11 @@ final class KeyHarborDemoAdminDisplay implements IDisplay {
 		$translations = is_array($translations) ? $translations : [];
 
 		$error = '';
-		if (!$this->usermanager->can(Permission::for('system', 'admin'))) {
+		if (!SettingsAdministrationAccess::isAllowed($this->authorization, KeyharbordemoSettingsTab::getName())) {
+			http_response_code(403);
 			$error = trim((string)($translations['permission_required'] ?? ''));
 			if ($error === '') {
-				$error = 'System administrator permission is required.';
+				return '';
 			}
 		}
 
