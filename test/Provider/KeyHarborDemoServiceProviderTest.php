@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo\Test\Provider;
+namespace Base3\KeyHarborDemo\Test\Provider;
 
-use CredentialFoundation\Api\ICredentialServiceProvider;
-use KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
+use Base3\CredentialFoundation\Api\ICredentialServiceProvider;
+use Base3\KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
 use PHPUnit\Framework\TestCase;
 
 final class KeyHarborDemoServiceProviderTest extends TestCase {

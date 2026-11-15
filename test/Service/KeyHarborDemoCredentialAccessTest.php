@@ -1,19 +1,19 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo\Test\Service;
+namespace Base3\KeyHarborDemo\Test\Service;
 
-use Base3\Accesscontrol\Api\IAccesscontrol;
-use Base3\Api\IAssetResolver;
-use Base3\Api\IMvcView;
-use Base3\Api\IRequest;
-use Base3\LinkTarget\Api\ILinkTargetService;
-use Base3\Logger\Api\ILogger;
-use Base3\Authorization\Api\IAuthorizationService;
-use Base3\Authorization\Dto\AuthorizationDecision;
-use CredentialFoundation\Api\ICredentialAccess;
-use CredentialFoundation\Dto\CredentialAuthenticationResult;
-use KeyHarborDemo\Display\KeyHarborDemoAdminDisplay;
-use KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
+use Base3\CoreFoundation\Accesscontrol\Api\IAccesscontrol;
+use Base3\CoreFoundation\Api\IAssetResolver;
+use Base3\CoreFoundation\Api\IMvcView;
+use Base3\CoreFoundation\Api\IRequest;
+use Base3\CoreFoundation\LinkTarget\Api\ILinkTargetService;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\CoreFoundation\Authorization\Api\IAuthorizationService;
+use Base3\CoreFoundation\Authorization\Dto\AuthorizationDecision;
+use Base3\CredentialFoundation\Api\ICredentialAccess;
+use Base3\CredentialFoundation\Dto\CredentialAuthenticationResult;
+use Base3\KeyHarborDemo\Display\KeyHarborDemoAdminDisplay;
+use Base3\KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
 use PHPUnit\Framework\TestCase;
 
 /**

@@ -1,20 +1,20 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo\Display;
+namespace Base3\KeyHarborDemo\Display;
 
-use Base3\Accesscontrol\Api\IAccesscontrol;
-use Base3\Api\IAssetResolver;
-use Base3\Api\IDisplay;
-use Base3\Api\IMvcView;
-use Base3\Api\IRequest;
-use Base3\LinkTarget\Api\ILinkTargetService;
-use Base3\Logger\Api\ILogger;
-use Base3\Authorization\Api\IAuthorizationService;
-use UiFoundation\Settings\SettingsAdministrationAccess;
-use KeyHarborDemo\SettingsTab\KeyharbordemoSettingsTab;
-use CredentialFoundation\Api\ICredentialAccess;
-use CredentialFoundation\Dto\CredentialAuthenticationResult;
-use KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
+use Base3\CoreFoundation\Accesscontrol\Api\IAccesscontrol;
+use Base3\CoreFoundation\Api\IAssetResolver;
+use Base3\CoreFoundation\Api\IDisplay;
+use Base3\CoreFoundation\Api\IMvcView;
+use Base3\CoreFoundation\Api\IRequest;
+use Base3\CoreFoundation\LinkTarget\Api\ILinkTargetService;
+use Base3\CoreFoundation\Logger\Api\ILogger;
+use Base3\CoreFoundation\Authorization\Api\IAuthorizationService;
+use Base3\UiFoundation\Settings\SettingsAdministrationAccess;
+use Base3\KeyHarborDemo\SettingsTab\KeyharbordemoSettingsTab;
+use Base3\CredentialFoundation\Api\ICredentialAccess;
+use Base3\CredentialFoundation\Dto\CredentialAuthenticationResult;
+use Base3\KeyHarborDemo\Provider\KeyHarborDemoServiceProvider;
 use Throwable;
 
 /**

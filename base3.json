@@ -1,7 +1,7 @@
 {
 	"manifestVersion": 1,
 	"name": "KeyHarborDemo",
-	"namespace": "KeyHarborDemo",
+	"namespace": "Base3\\KeyHarborDemo",
 	"version": "4.4.0",
 	"description": "KeyHarborDemo is a reference consumer for CredentialFoundation.",
 	"license": "GPL-3.0-or-later",

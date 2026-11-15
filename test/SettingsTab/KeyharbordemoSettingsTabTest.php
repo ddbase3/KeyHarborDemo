@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo\Test\SettingsTab;
+namespace Base3\KeyHarborDemo\Test\SettingsTab;
 
-use KeyHarborDemo\SettingsTab\KeyharbordemoSettingsTab;
+use Base3\KeyHarborDemo\SettingsTab\KeyharbordemoSettingsTab;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 

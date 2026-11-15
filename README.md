@@ -29,13 +29,13 @@ Each service can be granted independently to a credential.
 The provider is:
 
 ```text
-KeyHarborDemo\Provider\KeyHarborDemoServiceProvider
+Base3\KeyHarborDemo\Provider\KeyHarborDemoServiceProvider
 ```
 
 It implements:
 
 ```text
-CredentialFoundation\Api\ICredentialServiceProvider
+Base3\CredentialFoundation\Api\ICredentialServiceProvider
 ```
 
 ## Administration UI

@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo\Provider;
+namespace Base3\KeyHarborDemo\Provider;
 
-use CredentialFoundation\Api\ICredentialServiceProvider;
-use CredentialFoundation\Dto\CredentialServiceDefinition;
+use Base3\CredentialFoundation\Api\ICredentialServiceProvider;
+use Base3\CredentialFoundation\Dto\CredentialServiceDefinition;
 
 /**
  * Exposes several credential-protected services from one provider class.

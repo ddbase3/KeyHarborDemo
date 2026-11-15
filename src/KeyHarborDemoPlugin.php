@@ -1,9 +1,9 @@
 <?php declare(strict_types=1);
 
-namespace KeyHarborDemo;
+namespace Base3\KeyHarborDemo;
 
-use Base3\Api\IContainer;
-use Base3\Api\IPlugin;
+use Base3\CoreFoundation\Api\IContainer;
+use Base3\CoreFoundation\Api\IPlugin;
 
 final class KeyHarborDemoPlugin implements IPlugin {
 
