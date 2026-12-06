@@ -2,7 +2,7 @@
 	"manifestVersion": 1,
 	"name": "KeyHarborDemo",
 	"namespace": "Base3\\KeyHarborDemo",
-	"version": "4.4.0",
+	"version": "5.0.0",
 	"description": "KeyHarborDemo is a reference consumer for CredentialFoundation.",
 	"license": "GPL-3.0-or-later",
 	"maintainers": [
@@ -14,8 +14,8 @@
 	],
 	"repository": "https://github.com/ddbase3/KeyHarborDemo",
 	"dependencies": {
-		"Base3Framework": ">=4.10.0",
-		"CredentialFoundation": ">=4.1.0",
-		"UiFoundation": ">=4.3.0"
+		"Base3Framework": ">=5.0.0",
+		"CredentialFoundation": ">=5.0.0",
+		"UiFoundation": ">=5.0.0"
 	}
 }
